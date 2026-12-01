@@ -21,7 +21,7 @@
 | 9 | **UI 自动化的真相** | 微信 4.2 的 **UIA 控件树是空的**（Qt 只暴露一个 Pane）→ 只能截图 + 坐标；Qt 弹窗是独立顶层窗口，必须对它自己的 hwnd PostMessage | 客户区/屏幕两套坐标；`Confirm Friend Request` 独立 hwnd；按钮像素判据 | `docs/14` |
 | 10 | **自动通过好友申请** | 完整坐标路径 + 像素判据 + 异步三态判定（ok/uncertain/failed）；幂等脚本 0 点击退出 | Contacts→New Friends→第一行→Verify Now→弹窗点 OK；客户区坐标表 | `docs/14` |
 | 11 | **表情 / 文件发送（静态线）** | 表情：`+0x758/+0x768` 是两个 shared_ptr、`+0x778/+0x77C` gif 宽高，md5 在 `+0x120` MessageRecord；文件：`uploadfile` 不是 CGI、`filepath` 直填是负结果、**手写 XML 最可行** | 表情工厂 `0x1B59990`、发送点 `0x56DE020`；文件上传 `uploadappattach` reqid 105 / mars C2C（均异步）；AppMessage owner 0x7C0/body 0x7B0/ctor `0x1A0E7F0` | `docs/12 §8` |
-| 12 | **部署与运维工程** | 拓扑=插件 DLL+后端+会话1 daemon+宿主编排；部署 6 步幂等可回退；健康自检走**后端 API**（管道被独占时独立客户端报 231 是正常）；崩溃恢复手册 | 管道独占；`get_state/quick_send/get_messages`；探针五段式；VBox 六坑 | `docs/15` / `docs/17` |
+| 12 | **虚拟机部署与运维工程** | 拓扑=插件 DLL+后端+会话1 daemon+宿主编排；部署 6 步幂等可回退；健康自检走**后端 API**（管道被独占时独立客户端报 231 是正常）；崩溃恢复手册；VirtualBox 六个坑 | 管道独占；`get_state/quick_send/get_messages`；探针五段式；VM 复现环境 | `docs/10` / `docs/15` / **`docs/17`** |
 | 13 | **可复用工具链** | 12 个纯 Python 工具（只需 pefile/capstone/numpy）：PE 解析、xref/calls 扫描、强制反汇编、call 图、vtable 扫描、发布自检 | `tools/` 全部可跑；`publish_check.py`=发布卫生 | `tools/README.md` |
 | 14 | **方法论与踩坑** | 五步走：锚点→图→签名→反汇编→实机；每个结论要「坐标+反汇编/调用链+复现命令」三件套；工具 bug 会伪装成「版本差异」 | 13 条坑 + 六个隐蔽 bug | `docs/01` / `docs/06` |
 | 15 | **合规与治理** | 研究性质、无二进制/无真实数据/无绕过教程；免责、举报下架、贡献规范、发布自检 | 治理文件清单 | `DISCLAIMER.md` / `SECURITY.md` / `CONTRIBUTING.md` / `docs/18` |
