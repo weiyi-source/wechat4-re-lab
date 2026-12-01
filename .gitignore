@@ -1,0 +1,11 @@
+﻿# caches / generated
+__pycache__/
+*.pyc
+_cache_*.pkl
+funcs.bin
+strings.json
+/out/
+*.dll
+*.exe
+*.7z
+*.log
