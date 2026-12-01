@@ -6,6 +6,9 @@
 >
 > 本仓库只放**方法、坐标、证据、可复用脚本**，不含任何腾讯二进制文件。
 > 所有结论都在真机（VirtualBox 里的 Windows 11 + 正版微信）上验证过。
+>
+> 📚 **先看技术地图：[`docs/00-technology-overview.md`](docs/00-technology-overview.md)**
+> —— 15 个技术领域、关键坐标速查、能力矩阵，一页看完。
 
 ---
 
@@ -59,6 +62,7 @@
   LICENSE                        MIT
   .gitignore                     排除二进制、缓存、日志
 docs/
+  00-technology-overview.md      ★ 技术总览：15 个领域/坐标速查/能力矩阵（先看这个）
   01-methodology.md              逆向方法论（怎么在这类目标上不迷路）
   02-unpack-and-version-profile.md  微信 4.x 解包 + 版本定位（含 RVA↔文件偏移）
   03-native-send.md              原生发消息：消息对象布局与发送器机制
