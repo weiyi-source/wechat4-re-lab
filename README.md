@@ -69,6 +69,8 @@ docs/
   15-deployment-and-packaging.md   部署与打包：拓扑/一键恢复/回滚/发布清单
   16-r163-live-recv-gate-and-crash-forensics.md  ★ R163 增量：实时收消息 S1 安全闸门 +
                                     指针越界崩溃取证与恢复手册 + 四条静态线修正 + 发布审计
+  17-vm-automation-and-ops.md     虚拟机自动化与运维实践（脱敏）：拓扑/部署编排/健康自检/
+                                    UI 自动化底座/崩溃恢复/探针生命周期/VBox 六坑/风控注意
 tools/
   wxre.py            PE/函数表/字符串/引用扫描 基础库
   rtti_vtable_scan.py  用 MSVC COL（RTTI）精确定位 vtable / 反查函数落在哪个 vtable
