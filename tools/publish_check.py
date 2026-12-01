@@ -32,7 +32,8 @@ BINARY_EXT = {".dll", ".exe", ".pyd", ".so", ".bin", ".7z", ".zip", ".rar", ".ta
               ".gz", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".pdf",
               ".docx", ".pptx", ".xlsx", ".db", ".pkl"}
 GENERATED_PREFIX = ("_cache_",)
-REQUIRED = ("README.md", "LICENSE", ".gitignore")
+REQUIRED = ("README.md", "LICENSE", ".gitignore", "DISCLAIMER.md", "SECURITY.md",
+            "CONTRIBUTING.md")
 MAX_TEXT_BYTES = 4 * 1024 * 1024   # 单个文本文件上限，防止把大 dump 提交进去
 
 SECRET_PATTERNS = [

@@ -108,3 +108,7 @@ python deploy_backend.py                    # 后端（先手动推送 native_se
 
 **不放**：`Weixin.dll` / 安装包 / 注入后的 DLL 产物 / 客机镜像 / 任何腾讯版权文件。
 本项目的部署脚本假定「你自己从官方安装包提取 DLL 并搭好实验机」（见 `docs/10`）。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

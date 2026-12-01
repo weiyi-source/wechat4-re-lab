@@ -153,3 +153,7 @@ def rva_to_off(rva):
 
 > 解包靠「找 7z 头 + CRC」，版本定位靠「参照版验证工具链 + 集群对齐 + 反汇编/硬关系三重证据」，
 > 换算靠 pefile，字符串 xref 在 4.x 基本报废。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

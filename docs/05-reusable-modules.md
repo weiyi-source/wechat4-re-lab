@@ -151,3 +151,7 @@ build_wxtrace.bat      # MSVC x64，必须 /guard:cf（微信开着 CFG）
 
 > ⚠️ 任何注入 DLL 都要先在**不触发业务流程**的状态下验证无副作用；
 > 我们有过一次触发后虚拟化层直接 guru meditation 的经历（只能重启 VM）。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

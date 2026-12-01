@@ -40,6 +40,11 @@
 > 封禁或数据丢失**；动态手段（注入/hook/内存改写）还可能使目标进程崩溃。
 > 所有内容按「现状（AS IS）」提供，**作者不承担任何责任**；如权利人认为侵权，
 > 请通过 GitHub Issue 联系，核实后及时删除。完整条款见 [`DISCLAIMER.md`](DISCLAIMER.md)。
+>
+> 📄 治理文件：[DISCLAIMER.md](DISCLAIMER.md)（免责与使用条款）·
+> [SECURITY.md](SECURITY.md)（权利通知与下架流程）·
+> [CONTRIBUTING.md](CONTRIBUTING.md)（贡献规范）·
+> [docs/18](docs/18-compliance-and-legal.md)（合规与法律说明）
 
 ---
 
@@ -49,6 +54,8 @@
 根目录
   README.md                      本文件（能/不能给你什么、目录、进展、快速开始）
   DISCLAIMER.md                  免责声明与使用条款（首次使用必读）
+  SECURITY.md                    安全/权利通知与下架流程
+  CONTRIBUTING.md                贡献规范（禁止提交二进制/真实数据/滥用教程）
   LICENSE                        MIT
   .gitignore                     排除二进制、缓存、日志
 docs/
@@ -71,6 +78,8 @@ docs/
                                     指针越界崩溃取证与恢复手册 + 四条静态线修正 + 发布审计
   17-vm-automation-and-ops.md     虚拟机自动化与运维实践（脱敏）：拓扑/部署编排/健康自检/
                                     UI 自动化底座/崩溃恢复/探针生命周期/VBox 六坑/风控注意
+  18-compliance-and-legal.md     ★ 合规与法律说明：内容边界/法律框架/平台条款/隐私/下架/
+                                    发布自检清单
 tools/
   wxre.py            PE/函数表/字符串/引用扫描 基础库
   rtti_vtable_scan.py  用 MSVC COL（RTTI）精确定位 vtable / 反查函数落在哪个 vtable

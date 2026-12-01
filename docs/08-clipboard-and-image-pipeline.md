@@ -496,3 +496,7 @@ copy wxtrace3.dll 到客机 → loader2.exe --dll ...\wxtrace3.dll --pid <Weixin
 ```
 
 > 本仓库不包含腾讯 DLL；坐标仅对 **4.2.0.53** 有效，换版本必须重新定位。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

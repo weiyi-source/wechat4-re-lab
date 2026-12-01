@@ -98,3 +98,7 @@
 4. 用 MSVC 编译一个最小的注入 DLL（参考 `plugin-examples/wxtrace.cpp` 的 DllMain 形状）
 5. 构造 744B 文本消息对象 → 放进发送器 vector → 调 `SendRva`
 6. 用**数据库新行**验证（不要只看返回值；微信返回非 0 不代表失败）
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

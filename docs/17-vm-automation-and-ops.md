@@ -193,3 +193,7 @@ POST /api/quick_send {"args":["filehelper","self-check"]} → 等 DB 新行
 * 本文是**工程实践总结**，不同版本/环境的路径、端口、窗口几何都需重新确认；
 * UI 自动化天然脆弱（分辨率/DPI/主题/窗口位置变化都会失效），只能当**兜底**；
 * 进程内 hook 的边界见 `docs/16`：**不要在 hook 里跟随多级堆指针**。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

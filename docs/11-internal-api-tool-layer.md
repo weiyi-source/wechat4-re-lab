@@ -203,3 +203,7 @@ R162 的 §8 留了三个问题（全局对象/分派函数/能否进程内调�
 > `python tools/findref.py calls 0x2E57430 --limit 20`、
 > `python tools/rtti_vtable_scan.py <Weixin.dll> func 0xE5D770`、
 > `python tools/dis_around.py 0x2E5CC00 512`。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

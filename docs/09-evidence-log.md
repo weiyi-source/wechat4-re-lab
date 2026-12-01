@@ -287,3 +287,7 @@ python -c "import json,os,urllib.request; rt=json.load(open(os.path.expandvars(r
 > 该崩溃与恢复过程记录在私有侧 `re/zz_N_s2p0-crash-R163.md`；恢复步骤：关微信错误报告 →
 > Safe Mode 向导 Next×3 → Go to Weixin → Enter Weixin → 重注入 wxsend DLL → 重启后端。
 
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

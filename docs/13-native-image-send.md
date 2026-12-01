@@ -217,3 +217,7 @@ python C:\Users\wechat\wxsend\wxsend_client.py raw ^
   语义的直接沿用；
 * 大图上传耗时取决于 CDN（本次 20KB~128KB 均在秒级落库，异步 DB 写入约 1~5 s）；
 * 真实联系人/群发送尚未做端到端验证（filehelper 已完整证明协议与上传链路，微信自动上传/CDN 字段齐全）。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。

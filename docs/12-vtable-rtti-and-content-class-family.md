@@ -197,3 +197,7 @@ R162 曾推测表情内容类 `body+0x758..0x77F`（0x28 字节）是「md5 + �
 > `python tools/dis_around.py 0x1B67E30 320`、
 > `python tools/dis_around.py 0x56DE020 640`、
 > `python tools/findref.py refs 0x93AFE88 --limit 20`。
+
+---
+
+> 合规提醒：本文仅用于学习研究与互操作性分析，禁止用于他人账号自动化、批量营销/骚扰或任何违法用途。完整条款见 [`DISCLAIMER.md`](../DISCLAIMER.md) 与 [`docs/18`](18-compliance-and-legal.md)。
